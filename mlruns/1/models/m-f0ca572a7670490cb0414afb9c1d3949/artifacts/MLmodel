@@ -1,0 +1,22 @@
+artifact_path: file:///D:/All_the_Documents/PYTHON PROGRAMS/Deep Learning Practice/Project_AIML/mlruns/1/models/m-f0ca572a7670490cb0414afb9c1d3949/artifacts
+flavors:
+  python_function:
+    data: data
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.tensorflow
+    python_version: 3.10.20
+  tensorflow:
+    code: null
+    data: data
+    keras_version: 2.15.0
+    model_type: keras
+    save_format: tf
+mlflow_version: 3.11.1
+model_id: m-f0ca572a7670490cb0414afb9c1d3949
+model_size_bytes: 26389967
+model_uuid: m-f0ca572a7670490cb0414afb9c1d3949
+prompts: null
+run_id: 38f4663cf63246fe9a8030fd1b14218e
+utc_time_created: '2026-04-12 03:41:24.957102'
